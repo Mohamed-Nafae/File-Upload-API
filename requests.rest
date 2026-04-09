@@ -1,0 +1,17 @@
+POST http://127.0.0.1:5000/upload
+Content-Type: multipart/form-data; boundary=IamSplitter
+
+--IamSplitter
+Content-Disposition: form-data; name="data"
+Content-Type: application/json
+
+{
+    "name":"nafae"
+}
+--IamSplitter
+Content-Disposition: form-data; name="file"; filename="download.png"
+Content-Type: image/jpeg
+
+< ./download.png
+--IamSplitter--
+
